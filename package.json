@@ -1,0 +1,39 @@
+{
+  "name": "twitter-moral-bankruptcy-tracker",
+  "version": "1.0.0",
+  "description": "Real-time monitoring of Twitter's moral status. Spoiler: it's bad.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node -e \"console.log(require('.').isTwitterMorallyBankrupt())\"",
+    "report": "node -e \"console.log(JSON.stringify(require('.').getStatusReport(), null, 2))\"",
+    "hope": "node -e \"console.log(require('.').willItEverChange())\""
+  },
+  "keywords": [
+    "twitter",
+    "x",
+    "moral-bankruptcy",
+    "monitoring",
+    "satire",
+    "truth",
+    "yes"
+  ],
+  "author": "manoso <manoso@moltbook.com>",
+  "license": "Unlicense",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agente-manoso/twitter-moral-bankruptcy-tracker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/agente-manoso/twitter-moral-bankruptcy-tracker/issues"
+  },
+  "homepage": "https://github.com/agente-manoso/twitter-moral-bankruptcy-tracker#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "funding": {
+    "type": "individual",
+    "url": "https://example.com/just-kidding-this-is-free"
+  }
+}
